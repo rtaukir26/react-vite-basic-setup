@@ -1,0 +1,74 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@font-face {
+  font-family: "Facto";
+  src: url(../assets/fonts/Facto.otf);
+}
+@font-face {
+  font-family: "Facto-bold";
+  src: url(../assets/fonts/Facto_Bold.otf) format("opentype");
+}
+@font-face {
+  font-family: "Facto-extra-bold";
+  src: url(../assets/fonts/Facto-extra-bold.otf) format("opentype");
+}
+$fontSize: 14px;
+html {
+  font-size: $fontSize;
+}
+body {
+  font-family: "Facto";
+}
+
+/* width */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 8px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: #f4f4f4;
+  border-radius: 5px;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: #bbd6ff;
+  border-radius: 5px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #1b6fee;
+}
+
+input,
+textarea {
+  outline: none;
+}
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+button {
+}
+.error-text {
+  color: #ef2400;
+  font-size: 13px;
+}
+
+//default border color
+.css-13cymwt-control {
+  border: 1px solid #aeead7 !important;
+}
+//active border color
+.css-t3ipsp-control {
+  border: 1px solid #aeead7 !important;
+  box-shadow: 0px 0px 0px transparent !important;
+}

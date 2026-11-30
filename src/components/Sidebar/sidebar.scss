@@ -1,0 +1,36 @@
+.sidebar {
+  width: 25%;
+  background: #e1eaae;
+  padding: 15px;
+  box-shadow: 3px 3px 19px #0004;
+  margin-right: 10px;
+  .sb-ul {
+    // font-size: 14px;
+    li {
+      padding: 10px;
+      display: flex;
+      gap: 6px;
+      align-items: center;
+      border-radius: 3px;
+      transition: all 0.3s ease-in;
+      &:hover {
+        background: linear-gradient(174deg, #f6ffc4, #e7f1b0);
+        color: #000;
+      }
+      &.active {
+        // background: linear-gradient(174deg, #f6ffc4, #e7f1b0);
+        background: linear-gradient(171deg, #1a4146, #3e818b);
+        color: #fff;
+
+        font-weight: bold;
+        box-shadow: 2px 3px 6px #0004;
+        img {
+          filter: invert(1);
+        }
+      }
+      img {
+        width: 22px;
+      }
+    }
+  }
+}

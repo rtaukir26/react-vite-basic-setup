@@ -1,0 +1,17 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px;
+  // background: #72a1a1;
+  background: #1a4146;
+
+  span {
+    font-size: 22px;
+    font-weight: bold;
+    color: #fff;
+  }
+  img {
+    filter: invert(1);
+  }
+}

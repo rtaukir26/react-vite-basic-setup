@@ -1,0 +1,86 @@
+.dashboard {
+  padding: 15px;
+
+  .dash-wrapper {
+  }
+  .pd-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e1eaae;
+    margin-bottom: 15px;
+    h3 {
+      background: #e1eaae;
+      padding: 10px;
+      border-radius: 20px 0px 40px 0px;
+      width: 40%;
+      box-shadow: 1px 3px 4px #0002;
+    }
+  }
+  .patient-form {
+    .common-bg {
+      // background: #d4e18bb3;
+      // box-shadow: 2px 3px 6px #0005;
+      // padding: 10px;
+      // border-radius: 6px;
+      // margin-bottom: 10px;
+      // border: 1px solid #e1eaae;
+    }
+    .patient-details {
+    }
+    .form-grp {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 10px;
+      .input-grp {
+        display: flex;
+        flex-direction: column;
+        // gap: 4px;
+        width: 20%;
+      }
+      label {
+        margin-bottom: 4px;
+      }
+      input {
+        padding: 10px;
+        border: 1px solid #aeead7;
+        border-radius: 6px;
+        width: 100%;
+      }
+    }
+    .suggestion-hint {
+      position: relative;
+    }
+    .police_record {
+      flex-direction: row !important;
+      align-items: center;
+      gap: 7px;
+      label {
+        cursor: pointer;
+      }
+      input {
+        cursor: pointer;
+        width: auto;
+      }
+    }
+    .ps-sg-box {
+      position: absolute;
+      background: $main-white;
+      z-index: 10;
+      bottom: -125px;
+      width: 100%;
+    }
+    .btn-submit {
+      button {
+        border: none;
+        padding: 10px;
+        background: #f2f2f2;
+        width: 100px;
+        border-radius: 30px;
+        background: linear-gradient(171deg, #1a4146, #3e818b);
+        color: #fff;
+        box-shadow: 2px 4px 6px #0005;
+      }
+    }
+  }
+}
